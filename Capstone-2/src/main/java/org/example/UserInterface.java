@@ -6,7 +6,7 @@ import java.util.Scanner;
 
 public class UserInterface {
     private Scanner scanner = new Scanner(System.in);
-    private Menu menu = new Menu();
+    private Menu menu;
     private ReceiptPrinter receiptPrinter = new ReceiptPrinter();
 
     public UserInterface(Scanner scanner, Menu menu, ReceiptPrinter receiptPrinter) {
@@ -32,7 +32,6 @@ public class UserInterface {
                 default:
                     System.out.println("Invalid Option, Please try again!");
                     System.out.println("Goodbye, Have a great rest of your day!"); }
-
         }
     }
 
