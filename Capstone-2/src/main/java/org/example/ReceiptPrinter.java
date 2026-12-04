@@ -2,29 +2,33 @@ package org.example;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 
 public class ReceiptPrinter {
 
     private String receiptRecords = "receipts";
-
     public boolean printReceipt(Order order) {
 
-        // Create the filename
-        String fileName = order.getOrderDate().toString()
-                .substring(0, 19)
-                .replace("-", "")
-                .replace("T", "-")
-                .replace(":", "") + ".txt";
+        // Time!!
+        LocalDateTime orderDate = order.getOrderDate();
+        String date = orderDate.format(DateTimeFormatter.ofPattern("yyyyMMdd"));
+        String time = orderDate.format(DateTimeFormatter.ofPattern("HHmmss"));
 
-        String receipt = "====== Welcome to Skillet & Soul ======"
+        // Create the filename
+        String fileName = date + "-" + time + ".txt";
+
+        String receipt = "====== Welcome to Skillet & Soul ======\n"
                 + "Order Date: " + order.getOrderDate() + "\n\n"
                 + order.getDetails() + "\n"
-                + "========================================"
-                + "Order Total: $" + order.getTotal() + "\n"
-                + "========================================"
+                + "========================================\n"
+                + String.format("Order Total: $%.2f%n", order.getTotal())
+                + "========================================\n"
                 + "Thank you for your purchase!";
+
         // Save the receipt
         try {
+            Files.createDirectories(Path.of(receiptRecords));
             Files.writeString(Path.of(receiptRecords, fileName), receipt);
             System.out.println("Receipt saved successfully!");
             return true;

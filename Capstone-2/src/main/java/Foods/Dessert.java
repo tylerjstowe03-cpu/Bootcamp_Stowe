@@ -1,4 +1,7 @@
-package org.example;
+package Foods;
+
+import Enums.DessertSize;
+import org.example.OrderItem;
 
 public class Dessert implements OrderItem {
     private DessertSize size;
@@ -11,5 +14,5 @@ public class Dessert implements OrderItem {
     @Override
     public double getPrice() { return size.getPrice(); }
     @Override
-    public String getDetails() { return size + " " + type + " - $" + getPrice(); }
+    public String getDetails() { return String.format("%s %s - $%.2f", size, type, getPrice()); }
 }

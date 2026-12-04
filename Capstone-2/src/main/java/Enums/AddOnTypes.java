@@ -1,4 +1,4 @@
-package org.example;
+package Enums;
 
 import java.util.Map;
 

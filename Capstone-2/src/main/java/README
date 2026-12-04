@@ -1,0 +1,40 @@
+Skillet & Soul
+Project Overview
+Skillet & Soul is a Java console-based point-of-sale (POS) application for a soul food restaurant. It allows customers to build customized meals, order signature plates, drinks, and desserts, review their orders, and save itemized receipts after checkout.
+
+This project was developed for Capstone 2 to demonstrate object-oriented programming, Java Streams, collections, and file handling.
+Main Features
+- Build custom soul food plates with a choice of size, entrée, sides, sauces, and bread.
+- Choose classic sides, premium sides, extra meat, and other add-ons with size-based pricing.
+- Order and customize the Sunday Dinner signature plate by adding or removing add-ons and sauces.
+- Add drinks and desserts in multiple sizes.
+- Add multiple products to a single order and view the running total.
+- Review, confirm, or cancel an order at checkout.
+- Automatically generate itemized text receipts for confirmed orders.
+- Handle invalid menu selections and prevent empty-order checkout.
+Menu
+Plate Sizes
+Size	Base Price
+Small Plate	$8.50
+Dinner Plate	$12.50
+Family Plate	$18.50
+
+
+Entrées include fried chicken, smothered pork chops, fried catfish, and meatloaf. Classic sides are included; premium sides and other extras have additional charges based on plate size.
+Drinks and Desserts
+Size	Drinks	Desserts
+Small	$2.00	$3.50
+Medium	$2.50	$5.00
+Large	$3.00	$7.00
+
+
+Drinks: Sweet Tea, Lemonade, Fruit Punch, Water.
+
+Desserts: Peach Cobbler, Banana Pudding.
+Signature Plate — Sunday Dinner
+- Dinner Plate with Smothered Pork Chops
+- Mashed Potatoes and Collard Greens
+- Mac & Cheese
+- Brown Gravy
+- Dinner Roll
+Starting price: $15.00. The price updates when priced add-ons are added or removed.

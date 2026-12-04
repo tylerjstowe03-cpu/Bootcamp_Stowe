@@ -3,19 +3,35 @@ package org.example;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.Collectors;
 
 public class Order {
-    static List<OrderItem> items = new ArrayList<>();
-   LocalDateTime currentDateTime = LocalDateTime.now();
+    private List<OrderItem> items;
+    private LocalDateTime currentDateTime;
 
-   public void addItem(OrderItem item) {}
+    public Order() {
+        this.items = new ArrayList<>();
+        this.currentDateTime = LocalDateTime.now(); }
 
-   public double getTotal() {
-       return 0; }
+    public List<OrderItem> getItems() {
+        return List.copyOf(items); }
+    public LocalDateTime getOrderDate() {
+        return currentDateTime; }
 
-    public String getDetails() {
-        return ""; }
+    // MATH!! Order Amount
+    public double getTotal() { return items.stream().mapToDouble(OrderItem::getPrice).sum(); }
+    public String getDetails() { return items.stream().map(OrderItem::getDetails).collect(Collectors.joining("\n\n")); }
+
 
     public boolean isEmpty() {
-        return false; }
+        return items.isEmpty(); }
+    public int getItemCount() {
+        return items.size(); }
+    
+
+    // Add Item
+    public void addItem(OrderItem item) {
+        items.add(item); }
+    public void removeItem(int index) {
+        items.remove(index); }
 }
