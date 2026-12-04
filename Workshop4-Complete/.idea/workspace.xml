@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e9ac50d7-b9f9-4247-a926-05a958687fc8" name="Changes" comment="Final">
+      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/Contract.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/FileManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/Lease.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/Sales.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/AddOn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/Dessert.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/Drink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/OrderItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/ReceiptPrinter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/SignaturePlates.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/SoulFoodPlate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/UserInterface.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;tylerjstowe03-cpu&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/tylerjstowe03-cpu/Bootcamp_Stowe.git&quot;,
+    &quot;accountId&quot;: &quot;671ea3e1-edfb-4fd4-8d01-3727d3c444e3&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3M9Cl6PVj9mfByW5ObNpUTaM0Sj" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Bootcamp/Bootcamp_Stowe/Workshop4-Complete",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Bootcamp/Bootcamp_Stowe/Workshop4-Complete/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e9ac50d7-b9f9-4247-a926-05a958687fc8" name="Changes" comment="" />
+      <created>1794753548046</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794753548046</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Final" />
+    <option name="LAST_COMMIT_MESSAGE" value="Final" />
+  </component>
+</project>
