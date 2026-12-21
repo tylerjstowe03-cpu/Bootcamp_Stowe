@@ -1,27 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirSandboxBuildReloadHold"><![CDATA[{}]]></component>
+  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dfd86c64-ec57-44f2-9529-47b15311c3f1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/Enums/DessertSize.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Enums/DrinkSize.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Enums/EntreeTypes.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Foods/SignaturePlate.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/README" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/Menu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/AddOn.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/AddOn.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/AddOnTypes.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Enums/AddOnTypes.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Dessert.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Foods/Dessert.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Drink.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Foods/Drink.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Order.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/OrderItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/OrderItem.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/PlateSize.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Enums/PlateSize.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/ReceiptPrinter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/ReceiptPrinter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/SoulFoodPlate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Foods/SoulFoodPlate.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/UserInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/UserInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/controllers/MovieController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/entities/Movie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/repositories/MovieRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/services/MovieService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Workshop4-Complete/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Workshop4-Complete/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Workshop4-Complete/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Workshop4-Complete/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,8 +59,10 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "SecondBranch",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Bootcamp/Bootcamp_Stowe/Capstone-2",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -113,8 +106,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>

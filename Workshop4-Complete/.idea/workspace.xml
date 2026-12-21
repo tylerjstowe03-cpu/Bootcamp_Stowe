@@ -1,23 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AirWorkflowSchedules">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e9ac50d7-b9f9-4247-a926-05a958687fc8" name="Changes" comment="Final">
-      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/Contract.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/FileManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/Lease.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../AssetManager/src/main/java/New/Sales.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/AddOn.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/Dessert.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/Drink.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/Order.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/OrderItem.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/ReceiptPrinter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/SignaturePlates.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/SoulFoodPlate.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Capstone-2/src/main/java/org/example/UserInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/controllers/MovieController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/entities/Movie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/repositories/MovieRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../movieapi/movieapi/src/main/java/com/example/movieapi/services/MovieService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Capstone-2/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Capstone-2/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,32 +51,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Bootcamp/Bootcamp_Stowe/Workshop4-Complete",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Bootcamp/Bootcamp_Stowe/Workshop4-Complete/src/main/java/org/example/Main.java",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Bootcamp/Bootcamp_Stowe/Workshop4-Complete&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Bootcamp/Bootcamp_Stowe/Workshop4-Complete/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
